@@ -1,0 +1,5 @@
+# Local database exports may contain user or application data.
+backups/
+
+# Runtime user uploads should not be stored in source control.
+uploads/
